@@ -1,0 +1,57 @@
+
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+}
+.bi{
+    font-size: 25px;
+    margin-right: 15px;
+    padding-top: 15px;
+}
+
+.felkapottFilm {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSInJc-zs9mGGc64v29PGlFU4vPqA_0vX9RNKXHNvPtWw&s=10);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 200px;
+    height: 360px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    transition: all 0.6s ;
+    position: relative;
+    margin: 0 -10px;
+}
+.film3 {
+    width: 480px;
+    z-index: 4;
+    transform: rotateY(0deg) scale(1);
+}
+.film2 {
+    transform: rotateY(35deg) scale(0.92);
+    z-index: 3;
+}
+.film1 {
+    transform: rotateY(45deg) scale(0.85);
+    z-index: 1;
+}
+.film4 {
+    transform: rotateY(-35deg) scale(0.92);
+    z-index: 3;
+}
+.film5 {
+    transform: rotateY(-45deg) scale(0.85);
+    z-index: 2;
+}
+.felkapott:hover .felkapottFilm {
+    width: 200px;
+    z-index: 1;
+}
+.felkapott .felkapottFilm:hover {
+    width: 500px;
+    transform: rotateY(0deg) scale(1);
+    z-index: 5;
+}
