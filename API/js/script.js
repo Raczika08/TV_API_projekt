@@ -33,13 +33,26 @@ async function kiirfilm() {
         var data = await response.json()
         if (data.name != "Not Found") {
             db++
-            document.querySelector(".tesztfilm").innerHTML += `
-                <p>
-                id = ${data.id}, ${db} <br>
-                cím = ${data.name} <br>
-                rating =  ${data.rating.average} <br>
-                <img src="${data.image.medium}" alt="">
-                </p>`
+            document.querySelector(".tesztfilm").innerHTML +=  
+            `<div class="card my-3" style="width: 16rem;">
+            <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
+  <div class="card-body">
+  <div class="d-flex justify-content-between">
+                <div>
+<h5 class="card-title">${data.name}</h5>
+    <p class="card-text"> ${data.rating.average} <i class="bi bi-star-fill"></i></p>
+    <a href="#" class="btn btn-primary">Több infó</a>
+                </div>
+                <div>
+<form>  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+   
+  </div></form>
+                </div>
+            </div>
+    
+  </div>
+</div>`
         }
     }
     } catch (error) {
@@ -57,13 +70,16 @@ async function kiireloado() {
         var data = await response.json()
         if (data.name != "Not Found" && data.country != null ) {
             db++
-            document.querySelector(".teszteloado").innerHTML += `
-                <p>
-                id = ${data.id}, ${db}<br>
-                név = ${data.name} <br>
-                orszag =  ${data.country.name} <br>
-                <img src="${data.image.medium}" alt="">
-                </p>`
+            document.querySelector(".teszteloado").innerHTML += 
+             `<div class="card my-3" style="width: 16rem;">
+  <img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}">
+  <div class="card-body">
+    <h5 class="card-title">${data.name}</h5>
+    <p class="card-text">${data.country.name} <br>  ${data.id}, ${db}</p>
+    <a href="#" class="btn btn-primary">További szerepei</a>
+  </div>
+</div>`
+
         }
     }
     } catch (error) {
