@@ -35,25 +35,24 @@ async function kiirfilm() {
             db++
             document.querySelector(".tesztfilm").innerHTML +=  
             `<div class="card my-3" style="width: 16rem;">
-            <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
-  <div class="card-body">
-  <div class="d-flex justify-content-between">
-                <div>
-<h5 class="card-title">${data.name}</h5>
-    <p class="card-text"> ${data.rating.average} <i class="bi bi-star-fill"></i></p>
-    <a href="#" class="btn btn-primary">Több infó</a>
+                <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
+                <h5 class="filmCim">${data.name}</h5>
+                <div class="card-body pt-0">  
+                    <div class="d-flex justify-content-between">
+                        <div class="w-50">
+                            <h2 class="card-title">Megjelenés dátuma: <br> ${data.premiered}</h2>
+                            <button type="button" class="btn btn-info">Több infó</button>
+                        </div>
+                        <div class="my-auto my-auto">
+                            <form><div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input mt-1" id="exampleCheck1">
+                            </div></form>
+                        </div>
+                    </div>
                 </div>
-                <div>
-<form>  <div class="mb-3 form-check">
-    <input type="checkbox" class="form-check-input" id="exampleCheck1">
-   
-  </div></form>
-                </div>
-            </div>
-    
-  </div>
-</div>`
+            </div>`
         }
+        document.querySelector(".osszesFilmDb").innerHTML=db
     }
     } catch (error) {
         alert(error)
@@ -76,7 +75,8 @@ async function kiireloado() {
   <div class="card-body">
     <h5 class="card-title">${data.name}</h5>
     <p class="card-text">${data.country.name} <br>  ${data.id}, ${db}</p>
-    <a href="#" class="btn btn-primary">További szerepei</a>
+    <button type="button" class="btn btn-info">További szerepei</button>
+   
   </div>
 </div>`
 
