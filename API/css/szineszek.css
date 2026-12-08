@@ -1,0 +1,25 @@
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-size: 25px;
+    padding: 5px;
+    border: #000 1px solid;
+    border-radius: 3px;
+    box-shadow: 3px 3px 2px 1px #000;
+}
+.card{
+    box-shadow: 2px 2px 1px 0.5px #000;
+}
+.szineszek{
+    flex-wrap: wrap;
+    gap: 10px;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #efefef;
+}
