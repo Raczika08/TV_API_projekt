@@ -1,0 +1,59 @@
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a, .moreInfo, input{
+    text-decoration: none;
+    color: #000;
+    font-size: 25px;
+    padding: 5px;
+    border: #000 1px solid;
+    border-radius: 3px;
+    box-shadow: 3px 3px 2px 1px #000;
+}
+.moreInfo{
+    font-size: 18px;
+}
+.card{
+    box-shadow: 2px 2px 1px 0.5px #000;
+}
+.filmek{
+    flex-wrap: wrap;
+    gap: 10px;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #efefef;
+}
+.film .card img{
+    filter: brightness(65%);
+}
+.form-check-input{
+    background-color: #9a9a9a;
+    font-size: 30px;
+    margin: 0 auto;
+}
+.csillag{
+    position: absolute;
+    margin-left: -65px;
+    padding-top: 9px;
+    color: #ffff00;
+}
+.filmCim{
+    position: absolute;
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 320px;
+}
+.card-title{
+    font-size: 12px;
+}
+.form-check-input:checked {
+    background-color: #f5a51a;
+    border-color: #000000;
+}
+.form-check-input:focus {
+    border-color: #313131;
+    box-shadow: 0 0 0 .25rem rgba(56, 56, 55, 0.438);
+}

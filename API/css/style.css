@@ -1,7 +1,7 @@
 nav ul li{
     list-style-type: none;
 }
-nav ul li a{
+nav ul li a, .moreInfo{
     text-decoration: none;
     color: #000;
     font-size: 25px;
@@ -9,6 +9,9 @@ nav ul li a{
     border: #000 1px solid;
     border-radius: 3px;
     box-shadow: 3px 3px 2px 1px #000;
+}
+.moreInfo{
+    font-size: 18px;
 }
 .card{
     box-shadow: 2px 2px 1px 0.5px #000;
@@ -19,13 +22,15 @@ nav ul li a{
     margin-top: 50px;
 }
 .csatornak img{
-    border-radius: 50%;
+    border-radius: 30%;
+    height: 60px;
+    width: 60px;
 }
-.tesztfilm{
+.film, .eloado{
     flex-wrap: wrap;
     gap: 10px;
 }
-.tesztfilm .card img{
+.film .card img{
     filter: brightness(65%);
 }
 .form-check-input{

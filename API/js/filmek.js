@@ -1,0 +1,35 @@
+async function kiirfilm() {
+    var db = 0
+    var i = 0
+    try {
+        while (db <= 119) {
+        i++
+        var response = await fetch("https://api.tvmaze.com/shows/" + i)
+        var data = await response.json()
+        if (data.name != "Not Found") {
+            db++
+            document.querySelector(".filmek").innerHTML +=   `
+            <div class="card my-3" style="width: 16rem;">
+                <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
+                <h5 class="filmCim">${data.name}</h5>
+                <div class="card-body pt-0">  
+                        <div>
+                            <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
+                        </div>
+                    <div class="d-flex justify-content-between">
+                            <button type="button" class="moreInfo">Több infó</button>
+                            <form>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input mt-1" id="exampleCheck1">
+                                </div>
+                            </form>
+                    </div>
+                </div>
+            </div>`
+        }
+    }
+    } catch (error) {
+        alert(error)
+    }
+}
+kiirfilm()
