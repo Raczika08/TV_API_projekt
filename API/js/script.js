@@ -4,13 +4,13 @@ async function kiirfilm() {
     var i = 0
     try {
         while (db <= 11) {
-        i++
-        var response = await fetch("https://api.tvmaze.com/shows/" + i)
-        var data = await response.json()
-        if (data.name != "Not Found") {
-            db++
-            document.querySelector(".film").innerHTML +=  
-            `<div class="card my-3" style="width: 16rem;">
+            i++
+            var response = await fetch("https://api.tvmaze.com/shows/" + i)
+            var data = await response.json()
+            if (data.name != "Not Found") {
+                db++
+                document.querySelector(".film").innerHTML +=
+                    `<div class="card my-3" style="width: 16rem;">
                 <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
                 <h5 class="filmCim">${data.name}</h5>
                 <div class="card-body pt-0">  
@@ -27,8 +27,8 @@ async function kiirfilm() {
                     </div>
                 </div>
             </div>`
+            }
         }
-    }
     } catch (error) {
         alert(error)
     }
@@ -39,13 +39,13 @@ async function kiireloado() {
     var i = 0
     try {
         while (db <= 11) {
-        i++
-        var response = await fetch("https://api.tvmaze.com/people/" + i)
-        var data = await response.json()
-        if (data.name != "Not Found" && data.country != null ) {
-            db++
-            document.querySelector(".eloado").innerHTML += 
-             `<div class="card my-3" style="width: 16rem;">
+            i++
+            var response = await fetch("https://api.tvmaze.com/people/" + i)
+            var data = await response.json()
+            if (data.name != "Not Found" && data.country != null) {
+                db++
+                document.querySelector(".eloado").innerHTML +=
+                    `<div class="card my-3" style="width: 16rem;">
                 <img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}">
                 <div class="card-body">
                     <h5 class="card-title">${data.name}</h5>
@@ -53,8 +53,8 @@ async function kiireloado() {
                     <button type="button" class="moreInfo mx-auto">További szerepei</button>
                 </div>
             </div>`
+            }
         }
-    }
     } catch (error) {
         alert(error + data.id)
     }
@@ -63,35 +63,50 @@ async function kiireloado() {
 
 
 async function kiirFilmDb() {
-    var db = 0
-    var i = 0
+
     try {
-        while (db <= 3812) {
-            i++
-            var response = await fetch("https://api.tvmaze.com/shows/" + i)
-            var data = await response.json()
-            if (data.name != "Not Found") {
-                db++
-                document.querySelector(".osszesFilmDb").innerHTML=db
-            }
+        var response = await fetch("https://api.tvmaze.com/shows")
+        var data = await response.json()
+        if (data.name != "Not Found") {
+            var i = 0
+            var db = setInterval(() => {
+                if (i <= data.length) {
+                    document.querySelector(".osszesFilmDb").innerHTML = i++
+                }
+            }, 2)
+
+
         }
+
     } catch (error) {
         alert(error)
     }
 }
+function kiIrEvek(){
+      var i = 0
+            var db = setInterval(() => {
+                if(i<=13){
+                    document.querySelector(".tagok").innerHTML=i++
+                }
+                if(i<=11){
+                    document.querySelector(".evek").innerHTML=i++
+                }
+            }, 500)
+}
 async function kiirEloadoDb() {
-    var db = 0
-    var i = 0
     try {
-        while (db <= 1278) {
-            i++
-            var response = await fetch("https://api.tvmaze.com/people/" + i)
-            var data = await response.json()
-            if (data.name != "Not Found") {
-                db++
-                document.querySelector(".eloadoDb").innerHTML=db
-            }
+        var response = await fetch("https://api.tvmaze.com/people")
+        var data = await response.json()
+        if (data.name != "Not Found") {
+            var i = 0
+            var db = setInterval(() => {
+                if (i <= data.length) {
+                    document.querySelector(".eloadoDb").innerHTML = i++
+                }
+            }, 1)
+            
         }
+
     } catch (error) {
         alert(error)
     }
@@ -101,3 +116,4 @@ kiirEloadoDb()
 kiirFilmDb()
 kiireloado()
 kiirfilm()
+kiIrEvek()
