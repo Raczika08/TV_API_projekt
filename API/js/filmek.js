@@ -17,7 +17,7 @@ async function kiirfilm() {
                             <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
                         </div>
                     <div class="d-flex justify-content-between">
-                            <button type="button" class="moreInfo">Több infó</button>
+                            <button type="button" class="moreInfo" id="${i}">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
                                     <input type="checkbox" class="form-check-input mt-1" id="exampleCheck1">

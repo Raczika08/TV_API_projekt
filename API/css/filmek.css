@@ -20,8 +20,13 @@ nav ul li a, .moreInfo, input{
     flex-wrap: wrap;
     gap: 10px;
 }
+header, aside{
+position: sticky;
+}
+aside {
+  top: 200px;
+}
 header{
-    position: sticky;
     top: 0;
     z-index: 10;
     background-color: #efefef;
