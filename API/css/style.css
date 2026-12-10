@@ -1,7 +1,7 @@
 nav ul li{
     list-style-type: none;
 }
-nav ul li a, .moreInfo{
+nav ul li a, .moreInfo, .modal-body input{
     text-decoration: none;
     color: #000;
     font-size: 25px;

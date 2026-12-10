@@ -20,7 +20,7 @@
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="">Megnézendő filmek</a></li>
-                        <li class="m-auto"><a href=""><i class="bi bi-person-circle ps-2"></i> Bejelentkezés</a></li>
+                        <li class="m-auto"><a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="bi bi-person-circle ps-2"></i> Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
@@ -28,44 +28,58 @@
     </header>
     <main>
         <section>
-            <h1 class="text-center my-5">GeZso filmek</h1>
-            <div class="container d-flex justify-content-between text-center my-5">
-                <div>
-                    <p class="fs-1 fw-bold"> <span class="osszesFilmDb"></span></p>
-                    <p class="fs-4">Film / Sorozat</p>
+            <h1 class="text-center mt-5 mb-3">GeZsoMozi</h1>
+            <p class="text-center fs-4">Ismerje meg a filmezés világát velünk!</p>
+            <div class="container d-flex justify-content-evenly text-center my-5 p-4 rounded rounded-4 shadow">
+                <div class="w-50">
+                    <h2>Rólunk</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt ex perspiciatis voluptatibus maxime quisquam? Ex laboriosam incidunt cupiditate adipisci ea. Labore at sunt facere neque quidem fuga exercitationem aperiam perspiciatis!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci placeat dolorum modi alias blanditiis maxime, odit iste pariatur nesciunt distinctio aperiam asperiores suscipit dolores. Voluptatem porro blanditiis modi velit vitae?</p>
                 </div>
-                <div>
-                    <p class="fs-1 fw-bold"><span class="eloadoDb"></span></p>
-                    <p class="fs-4">Előadó</p>
+                <div class="w-50 d-flex justify-content-evenly">
+                    <div>
+                        <div>
+                            <p class="fs-1 fw-bold"> <span class="osszesFilmDb"></span></p>
+                            <p class="fs-4">Film / Sorozat</p>
+                        </div>
+                        <div>
+                            <p class="fs-1 fw-bold"><span class="eloadoDb"></span></p>
+                            <p class="fs-4">Előadó</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <p class="fs-1 fw-bold"><span class="evek"></span></p>
+                            <p class="fs-4">Év tapasztalat</p>
+                        </div>
+                        <div>
+                            <p class="fs-1 fw-bold"><span class="tagok"></span></p>
+                            <p class="fs-4">GeZsoMozi tag</p>
+                        </div>
+                    </div>
+
                 </div>
-                <div>
-                    <p class="fs-1 fw-bold"><span class="evek"></span></p>
-                    <p class="fs-4">Év tapasztalat</p>
-                </div>
-                <div>
-                    <p class="fs-1 fw-bold"><span class="tagok"></span></p>
-                    <p class="fs-4">GeZsoMozi tag</p>
-                </div>
+
             </div>
-            <div class="container d-flex justify-content-between text-center csatornak my-5">
+            <div class="container shadow p-3 rounded rounded-4 d-flex justify-content-evenly text-center csatornak my-5">
                 <div>
                     <p class="m-2"><img src="img/Netflix.png" alt="Netflix" title="Netflix"></p>
-                    <p>Netflix</p>
+                    <p class="m-0">Netflix</p>
                 </div>
                 <div>
                     <p class="m-2"><img src="img/skyshowtime.png" alt="SkyShowtime" title="SkyShowtime">
                     </p>
-                    <p>SkyShowtime</p>
+                    <p class="m-0">SkyShowtime</p>
                 </div>
                 <div>
                     <p class="m-2"><img src="img/hbo.webp" alt="hbo" title="hbo">
                     </p>
-                    <p>HBO</p>
+                    <p class="m-0">HBO</p>
                 </div>
                 <div>
                     <p class="m-2"><img src="img/disnep.png" alt="Disnep+" title="Disnep+">
                     </p>
-                    <p>Disnep+</p>
+                    <p class="m-0">Disnep+</p>
                 </div>
             </div>
 
@@ -81,6 +95,34 @@
     <footer>
         <p class="text-center">&copy;Minden jog fenntartva!</p>
     </footer>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Bejelentkezés</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <input type="text" class="form-control felhasznalonev" placeholder="Felhasználónév">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control filmKereso" placeholder="Email címe">
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control filmKereso" placeholder="Jelszó">
+                    </div>
+                    <p>Példa: KisAnna, kiss.anna9@freemail.hu, KisAnNaVoK</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                    <button type="button" class="btn btn-success">Bejelentkezés</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>

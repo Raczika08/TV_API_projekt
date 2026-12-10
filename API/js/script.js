@@ -1,4 +1,3 @@
-
 async function kiirfilm() {
     var db = 0
     var i = 0
