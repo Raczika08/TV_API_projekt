@@ -12,30 +12,38 @@
 
 <body>
     <header class="p-1 mb-5">
-        <div class="container">
+        <div class="container-fluid">
             <div class="row my-4">
                 <nav>
-                    <ul class="d-flex justify-content-evenly">
+                    <ul class="d-flex justify-content-evenly m-0">
                         <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="">Megnézendő filmek</a></li>
-                        <li class="m-auto"><a href=""><i class="bi bi-person-circle"></i> Bejelentkezés</a></li>
+                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
         </div>
     </header>
-    <main>
-        <div class="container">
-            <section>
-                <h1 class="text-center">GeZsoMozi Színészei</h1>
-                <div class="kereso">
-                    <div class="mb-3">
-                        <input type="text" class="form-control szineszKereso" placeholder="Színész neve">
+    <main class="mx-3">
+        <div class="container-fluid d-flex">
+            <aside class="w-25 vh-100 fixed">
+                <div class="d-flex h-75">
+                    <div class="keres mx-4 w-100">
+                        <h2 class="text-center mb-4">Kereső sáv</h2>
+                        <div class="kereso w-100">
+                            <div class="mb-4 text-center">
+                                <input type="text" class="filmKereso m-auto"
+                                    placeholder="Színész neve">
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="szineszek d-flex justify-content-between"></div>
+            </aside>
+            <section class="w-75">
+                <h1 class="text-center mb-4">GeZsoMozi Színészei</h1>
+                <div class="szineszek d-flex justify-content-evenly"></div>
             </section>
         </div>
     </main>

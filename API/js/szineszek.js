@@ -12,10 +12,13 @@ async function kiireloado() {
              `<div class="card my-3" style="width: 16rem;">
                 <img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}">
                 <div class="card-body">
-                    <h5 class="card-title">${data.name}</h5>
-                    <p class="card-text">${data.country.name}</p>
-                    <button type="button" class="moreInfo">További szerepei</button>
-                
+                    <div>
+                        <h3 class="szineszNev">${data.name}</h3>
+                        <h2 class="card-title">${data.country.name}</2>
+                    </div>
+                    <div>
+                        <button type="button" class="moreInfo">További szerepei</button>
+                    </div>
                 </div>
             </div>`
         }

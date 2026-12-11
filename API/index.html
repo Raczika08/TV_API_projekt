@@ -12,95 +12,102 @@
 
 <body>
     <header class="p-1 mb-5">
-        <div class="container">
+        <div class="container-fluid">
             <div class="row my-4">
                 <nav>
-                    <ul class="d-flex justify-content-evenly">
+                    <ul class="d-flex justify-content-evenly m-0">
                         <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="">Megnézendő filmek</a></li>
-                        <li class="m-auto"><a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="bi bi-person-circle ps-2"></i> Bejelentkezés</a></li>
+                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
         </div>
     </header>
-    <main>
+    <main class="px-5">
         <section>
-            <h1 class="text-center mt-5 mb-3">GeZsoMozi</h1>
-            <p class="text-center fs-4">Ismerje meg a filmezés világát velünk!</p>
-            <div class="container d-flex justify-content-evenly text-center my-5 p-4 rounded rounded-4 shadow">
-                <div class="w-50">
-                    <h2>Rólunk</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt ex perspiciatis voluptatibus maxime quisquam? Ex laboriosam incidunt cupiditate adipisci ea. Labore at sunt facere neque quidem fuga exercitationem aperiam perspiciatis!</p>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci placeat dolorum modi alias blanditiis maxime, odit iste pariatur nesciunt distinctio aperiam asperiores suscipit dolores. Voluptatem porro blanditiis modi velit vitae?</p>
-                </div>
-                <div class="w-50 d-flex justify-content-evenly">
-                    <div>
-                        <div>
-                            <p class="fs-1 fw-bold"> <span class="osszesFilmDb"></span></p>
-                            <p class="fs-4">Film / Sorozat</p>
-                        </div>
-                        <div>
-                            <p class="fs-1 fw-bold"><span class="eloadoDb"></span></p>
-                            <p class="fs-4">Előadó</p>
-                        </div>
-                    </div>
-                    <div>
-                        <div>
-                            <p class="fs-1 fw-bold"><span class="evek"></span></p>
-                            <p class="fs-4">Év tapasztalat</p>
-                        </div>
-                        <div>
-                            <p class="fs-1 fw-bold"><span class="tagok"></span></p>
-                            <p class="fs-4">GeZsoMozi tag</p>
+            <div class="container-fluid text-center my-5 p-4 rounded rounded-4 rolunk">
+                <h1 class="text-center mt-5 mb-3">GeZsoMozi</h1>
+                <p class="text-center fs-4">Ismerje meg a filmezés világát velünk!</p>
+                <div class="d-flex justify-content-evenly mt-5">
+                    <div class="w-75">
+                        <h2 class="mb-5">Rólunk</h2>
+                        <div class="w-75 mx-auto fs-5">
+                            <p class="elsoBekezdes">A Gezso Mozi célja, hogy a filmek varázslatos világát közelebb hozza
+                                minden
+                                korosztályhoz. Hiszünk abban, hogy egy jó film nem csupán szórakozás, hanem közös
+                                élmény, amely emlékeket teremt és összehozza az embereket. Nálunk mindenki megtalálhatja
+                                a számára tökéletes kikapcsolódást, legyen szó izgalmas akciófilmekről, romantikus
+                                történetekről, vígjátékokról vagy családi filmekről.</p>
+                            <p>Fontos számunkra a kellemes hangulat, a minőségi szórakozás és a felejthetetlen mozis
+                                élmény. Szeretnénk, ha minden látogatónk úgy távozna az oldalunkról, hogy már alig várja
+                                a
+                                következő filmezést. <strong>Gezso Mozi - ahol minden film egy új élmény!</strong></p>
                         </div>
                     </div>
-
+                    <div class="w-50 my-auto">
+                        <div class="d-flex justify-content-evenly">
+                            <div class="w-50">
+                                <p class="fs-1 fw-bold"> <span class="osszesFilmDb"></span></p>
+                                <p class="fs-4">Film / Sorozat</p>
+                            </div>
+                            <div class="w-50">
+                                <p class="fs-1 fw-bold"><span class="eloadoDb"></span></p>
+                                <p class="fs-4">Előadó</p>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-evenly">
+                            <div class="w-50">
+                                <p class="fs-1 fw-bold"><span class="evek"></span></p>
+                                <p class="fs-4">Év tapasztalat</p>
+                            </div>
+                            <div class="w-50">
+                                <p class="fs-1 fw-bold"><span class="tagok"></span></p>
+                                <p class="fs-4">GeZsoMozi tag</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
+                <div class="csatornak d-flex justify-content-evenly mt-5">
+                    <div>
+                        <p class="m-2"><img src="img/Netflix.png" alt="Netflix" title="Netflix"></p>
+                        <p class="m-0">Netflix</p>
+                    </div>
+                    <div>
+                        <p class="m-2"><img src="img/skyshowtime.png" alt="SkyShowtime" title="SkyShowtime">
+                        </p>
+                        <p class="m-0">SkyShowtime</p>
+                    </div>
+                    <div>
+                        <p class="m-2"><img src="img/hbo.webp" alt="hbo" title="hbo">
+                        </p>
+                        <p class="m-0">HBO</p>
+                    </div>
+                    <div>
+                        <p class="m-2"><img src="img/disnep.png" alt="Disnep+" title="Disnep+">
+                        </p>
+                        <p class="m-0">Disnep+</p>
+                    </div>
+                </div>
             </div>
-            <div class="container shadow p-3 rounded rounded-4 d-flex justify-content-evenly text-center csatornak my-5">
-                <div>
-                    <p class="m-2"><img src="img/Netflix.png" alt="Netflix" title="Netflix"></p>
-                    <p class="m-0">Netflix</p>
-                </div>
-                <div>
-                    <p class="m-2"><img src="img/skyshowtime.png" alt="SkyShowtime" title="SkyShowtime">
-                    </p>
-                    <p class="m-0">SkyShowtime</p>
-                </div>
-                <div>
-                    <p class="m-2"><img src="img/hbo.webp" alt="hbo" title="hbo">
-                    </p>
-                    <p class="m-0">HBO</p>
-                </div>
-                <div>
-                    <p class="m-2"><img src="img/disnep.png" alt="Disnep+" title="Disnep+">
-                    </p>
-                    <p class="m-0">Disnep+</p>
-                </div>
+            <div class="container-fluid">
+                <div class="film d-flex justify-content-evenly"></div>
             </div>
-
-            <div class="container ">
-                <div class="film d-flex justify-content-between"></div>
-
-            </div>
-            <div class="container ">
-                <div class="eloado d-flex justify-content-between"></div>
+            <div class="container-fluid">
+                <div class="eloado d-flex justify-content-evenly"></div>
             </div>
         </section>
     </main>
     <footer>
         <p class="text-center">&copy;Minden jog fenntartva!</p>
     </footer>
-
-    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal bejelentkezesModal" tabindex="-1">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h1 class="modal-title fs-5" id="exampleModalLabel">Bejelentkezés</h1>
+                    <h5 class="modal-title">Bejelentkezés</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">

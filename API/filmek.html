@@ -12,15 +12,15 @@
 
 <body>
     <header class="p-1 mb-5">
-        <div class="container">
+        <div class="container-fluid">
             <div class="row my-4">
                 <nav>
-                    <ul class="d-flex justify-content-evenly">
+                    <ul class="d-flex justify-content-evenly m-0">
                         <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="">Megnézendő filmek</a></li>
-                        <li class="m-auto"><a href=""><i class="bi bi-person-circle"></i> Bejelentkezés</a></li>
+                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
@@ -30,37 +30,31 @@
         <div class="container-fluid d-flex">
             <aside class="w-25 vh-100 fixed">
                 <div class="d-flex h-75">
-                    <div class="csatornak w-25 d-flex flex-column justify-content-between">
-                        <p><img class="w-100 rounded-circle" src="img/Netflix.png" alt="Netflix" title="Netflix"></p>
-                        <p><img class="w-100 rounded-circle" src="img/skyshowtime.png" alt="SkyShowtime" title="SkyShowtime"></p>
-                        <p><img class="w-100 rounded-circle" src="img/hbo.webp" alt="HBO" title="HBO"></p>
-                        <p><img class="w-100 rounded-circle" src="img/disnep.png" alt="Disnep" title="Disnep"></p>
+                    <div class="csatornak text-center w-25 d-flex flex-column justify-content-evenly">
+                        <p><img src="img/Netflix.png" alt="Netflix" title="Netflix"></p>
+                        <p><img src="img/skyshowtime.png" alt="SkyShowtime" title="SkyShowtime"></p>
+                        <p><img src="img/hbo.webp" alt="HBO" title="HBO"></p>
+                        <p><img src="img/disnep.png" alt="Disnep" title="Disnep"></p>
                     </div>
-                    <div class="keres mx-4">
+                    <div class="keres mx-4 w-75">
                         <h2 class="text-center mb-4">Kereső sáv</h2>
-                        <div class="kereso ">
-                            <div class="mb-4 ">
-                                <label class="fw-bold">Kereső</label>
-                                <input type="text" class="form-control filmKereso m-auto"
-                                    placeholder="Film / sorozat címe">
+                        <div class="kereso text-center">
+                            <div class="my-5">
+                                <input type="text" class="filmKereso" placeholder="Film / sorozat címe">
                             </div>
-                            <div class="mb-4">
-                                <label class="form-label fw-bold">Műfaj választó</label>
-                                <select class="form-select" aria-label="Default select example">
+                            <div class="my-5">
+                                <select class="" aria-label="Default select example">
                                     <option selected> <span class="fw-bold"></span>Válaszd ki a műfajt</option>
                                     <option value="1">One</option>
                                     <option value="2">Two</option>
                                     <option value="3">Three</option>
                                 </select>
                             </div>
-                           <div class="mb-4">
-                                <label for="customRange1" class="form-label fw-bold">Film / sorozat értékelése</label>
-                                <input type="range" class="form-range">
+                            <div class="my-5">
+                                <input type="number" class="minEvszam" placeholder="Legkorábbi év">
                             </div>
-                            <div class="mb-4">
-                                <label class="form-label fw-bold">Kiadási év:</label>
-                                <input type="number" class="minEvszam form-control mb-4" placeholder="Legkorábbi év">
-                                <input type="number" class="maxEvszam form-control" placeholder="Legkésöbbi év">
+                            <div class="my-5">
+                                <input type="number" class="maxEvszam" placeholder="Legkésöbbi év">
                             </div>
                         </div>
 
@@ -68,8 +62,8 @@
                 </div>
             </aside>
             <section class="w-75">
-                <h1 class="text-center">GeZsoMozi Filmek</h1>
-                <div class="filmek d-flex justify-content-between"></div>
+                <h1 class="text-center mb-4">GeZsoMozi Filmek</h1>
+                <div class="filmek d-flex justify-content-evenly"></div>
             </section>
         </div>
     </main>
