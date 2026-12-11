@@ -17,7 +17,7 @@ async function kiireloado() {
                         <h2 class="card-title">${data.country.name}</2>
                     </div>
                     <div>
-                        <button type="button" class="moreInfo">További szerepei</button>
+                        <button type="button" class="moreInfo"  onclick="megnyitas(${data.id})">További szerepei</button>
                     </div>
                 </div>
             </div>`
@@ -29,3 +29,6 @@ async function kiireloado() {
 }
 kiireloado()
 
+function megnyitas(i) {
+    window.location.href = "szinesz.html?id=" + i;
+};

@@ -6,28 +6,63 @@ async function kiir() {
         var response = await fetch("https://api.tvmaze.com/shows/" + i)
         var data = await response.json()
         if (data.name != "Not Found") {
-            document.querySelector(".film").innerHTML += 
-            `<div class="card my-3" style="width: 16rem;">
-                <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
-                
-                <div class="card-body pt-0">  
-                        <div>
-                            <h3 class="filmCim">${data.name}</h3>
-                            <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
-                        </div>
-                    <div class="d-flex justify-content-between">
-                            <button type="button" class="moreInfo">Több infó</button>
-                            <form>
-                                <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck1">
-                                </div>
-                            </form>
+            document.querySelector(".filmCim").innerHTML = data.name
+            document.querySelector(".kep").src = data.image.medium
+            document.querySelector(".kep").alt = data.name
+            document.querySelector(".kep").title = data.name
+            document.querySelector(".tipus").innerHTML = data.type
+            document.querySelector(".nyelv").innerHTML = data.language
+            document.querySelector(".mufaj").innerHTML = data.genres
+            if (data.averageRuntime % 60) {
+                var ora = data.averageRuntime % 60
+                var perc = data.averageRuntime / 60
+                document.querySelector(".time .hour").innerHTML = ora + " óra"
+                document.querySelector(".time .min").innerHTML = perc +" perc"
+            }else{
+                document.querySelector(".time .hour").innerHTML = ""
+                document.querySelector(".time .min").innerHTML = data.averageRuntime + " perc"
+            }
+
+
+            document.querySelector(".megjelenes").innerHTML = data.premiered
+            document.querySelector(".leiras").innerHTML = data.summary
+
+        }
+    } catch (error) {
+        alert("Hiba" + error)
+    }
+}
+async function kiireloado() {
+    try {
+        var response = await fetch("https://api.tvmaze.com/shows/" + i + "/cast")
+        var data = await response.json()
+        for (let j = 0; j <= data.length; j++) {
+            if (data[j].person.name != "Not Found" && data[j].person.country != null && data[j].person.image != null) {
+
+                document.querySelector(".szineszek").innerHTML +=
+                    `<div class="card my-3 " style="width: 16rem;">
+                <img src="${data[j].person.image.medium}" class="card-img-top" alt="${data[j].person.name}" title="${data[j].person.name}">
+                <div class="card-body">
+                    <div>
+                        <h3 class="szineszNev">${data[j].person.name}</h3>
+                        <h2 class="card-title fs-4">${data[j].character.name}</2>
+                    </div>
+                    <div class="m-auto">
+                        <button type="button" class="moreInfo" onclick="megnyitas(${data[j].person.id})">További szerepei</button>
                     </div>
                 </div>
             </div>`
+            }
+
         }
+
     } catch (error) {
-        alert("Hiba"+error)
+        alert(error)
     }
 }
+kiireloado()
 kiir()
+
+function megnyitas(i) {
+    window.location.href = "szinesz.html?id=" + i;
+};

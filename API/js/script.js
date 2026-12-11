@@ -37,7 +37,6 @@ async function kiirfilm() {
         alert(error)
     }
 }
-
 async function kiireloado() {
     var db = 0
     var i = 0
@@ -54,7 +53,7 @@ async function kiireloado() {
                 <div class="card-body">
                     <h5 class="card-title">${data.name}</h5>
                     <p class="card-text">${data.country.name}</p>
-                    <button type="button" class="moreInfo mx-auto">További szerepei</button>
+                    <button type="button" class="moreInfo mx-auto" onclick="megnyitasSzinesz(${data.id})">További szerepei</button>
                 </div>
             </div>`
             }
@@ -63,9 +62,6 @@ async function kiireloado() {
         alert(error + data.id)
     }
 }
-
-
-
 async function kiirFilmDb() {
 
     try {
