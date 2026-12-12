@@ -25,7 +25,7 @@ async function kiirfilm() {
                             <button type="button" class="moreInfo" onclick="megnyitasFilm(${data.id})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck1">
+                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data.id}">
                                 </div>
                             </form>
                     </div>

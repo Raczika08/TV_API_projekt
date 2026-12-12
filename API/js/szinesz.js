@@ -20,7 +20,7 @@ async function kiir() {
                 if (d.getMonth() + 1 < szulEv[1] || (d.getMonth() + 1 == szulEv[1])&& d.getDate() < szulEv[2]) {
                     kor--
                 }
-                document.querySelector(".halal").innerHTML = kor
+                document.querySelector(".halal").innerHTML = "Nem "+ kor +" éves"
             } else {
                 document.querySelector(".halal").innerHTML = data.deathday
             }
@@ -34,25 +34,25 @@ async function kiIrFilmek() {
         var response = await fetch("https://api.tvmaze.com/people/" + i + "?embed=castcredits")
         var data = await response.json()
         var filmek = data._embedded.castcredits
-        for (let j = 0; j <= filmek.length; j++) {
+        for (let j = 0; j < filmek.length; j++) {
             if (filmek[j]._links.show.href != null && filmek[j]._links.show.name != null && filmek[j]._links.character.href != null && filmek[j]._links.character.name != null) {
                 var linkfilm = filmek[j]._links.show.href
                 try {
                     var responseShow = await fetch(linkfilm)
                     var dataShow = await responseShow.json()
                     document.querySelector(".filmek").innerHTML += `
-                        <div class="card my-3" style="width: 16rem;">
-                            <p><img src="${dataShow.image.medium}" class="card-img-top" alt="${dataShow.name}" title="${dataShow.name}"></img> <span class="csillag"> ${dataShow.rating.average} <i class="bi bi-star-fill"></i><span></p>
-                            <div class="card-body pt-0">  
+                        <div class="card my-3 d-flex flex-column" style="width: 16rem; height: 558px;">
+                            <p><img src="${dataShow.image.medium}" class="card-img-top" alt="${dataShow.name}" title="${dataShow.name}"></img> <span class="csillag"> ${((dataShow.rating.average!=null)?(dataShow.rating.average):0)} <i class="bi bi-star-fill"></i><span></p>
+                            <div class="card-body pt-0 d-flex flex-column">  
                                 <div>
                                     <h3 class="filmCim">${dataShow.name}</h3>
                                     <h2 class="card-title">Megjelenés dátuma: ${dataShow.premiered}</h2>
                                 </div>
-                                <div class="d-flex justify-content-between">
+                                <div class="d-flex justify-content-between mt-auto">
                                         <button type="button" class="moreInfo" onclick="megnyitas(${dataShow.id})">Több infó</button>
                                         <form>
                                             <div class="mb-3 form-check">
-                                                <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck1">
+                                                <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${dataShow.id}">
                                             </div>
                                         </form>
                                 </div>

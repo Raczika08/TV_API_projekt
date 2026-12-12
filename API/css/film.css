@@ -80,6 +80,11 @@ section ul li{
     margin-bottom: 48px;
     margin-top: 24px;
 }
+.row, .cimke{
+    box-shadow: 3px 3px 2px 1px #8a6a45;
+    background-color: #33241b;
+    color: #f3e7cf;
+}
 .card img{
     filter: brightness(60%);
 }

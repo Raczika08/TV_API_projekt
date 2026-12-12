@@ -12,18 +12,17 @@ async function kiir() {
             document.querySelector(".kep").title = data.name
             document.querySelector(".tipus").innerHTML = data.type
             document.querySelector(".nyelv").innerHTML = data.language
-            document.querySelector(".mufaj").innerHTML = data.genres
-            if (data.averageRuntime % 60) {
-                var ora = data.averageRuntime % 60
-                var perc = data.averageRuntime / 60
+            document.querySelector(".mufaj").innerHTML = ((data.genres="Not found")?"Nincs":data.genres)
+            document.querySelector(".time .min").innerHTML = perc + " perc"
+            if (data.averageRuntime % 60==0) {
+                var ora = Math.floor(data.averageRuntime / 60)
+                var perc = data.averageRuntime % 60
                 document.querySelector(".time .hour").innerHTML = ora + " óra"
-                document.querySelector(".time .min").innerHTML = perc +" perc"
+                document.querySelector(".time .min").innerHTML = ((perc>0)?(perc+" perc"):"") 
             }else{
                 document.querySelector(".time .hour").innerHTML = ""
                 document.querySelector(".time .min").innerHTML = data.averageRuntime + " perc"
             }
-
-
             document.querySelector(".megjelenes").innerHTML = data.premiered
             document.querySelector(".leiras").innerHTML = data.summary
 
@@ -40,15 +39,15 @@ async function kiireloado() {
             if (data[j].person.name != "Not Found" && data[j].person.country != null && data[j].person.image != null) {
 
                 document.querySelector(".szineszek").innerHTML +=
-                    `<div class="card my-3 " style="width: 16rem;">
+                    `<div class="card my-3" style="width: 16rem;">
                 <img src="${data[j].person.image.medium}" class="card-img-top" alt="${data[j].person.name}" title="${data[j].person.name}">
-                <div class="card-body">
+                <div class="card-body d-flex flex-column">
                     <div>
                         <h3 class="szineszNev">${data[j].person.name}</h3>
                         <h2 class="card-title fs-4">${data[j].character.name}</2>
                     </div>
-                    <div class="m-auto">
-                        <button type="button" class="moreInfo" onclick="megnyitas(${data[j].person.id})">További szerepei</button>
+                    <div class="mt-auto">
+                        <button type="button" class="moreInfo gombAlul" onclick="megnyitas(${data[j].person.id})">További szerepei</button>
                     </div>
                 </div>
             </div>`
