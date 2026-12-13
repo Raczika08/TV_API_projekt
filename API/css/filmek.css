@@ -1,7 +1,7 @@
 input, select{
     box-shadow: 2px 2px 1px 0.5px #8a6a45;
     width: 80%;
-    margin-bottom: 40px;
+    margin-bottom: 25px;
 }
 input:focus, select:focus{
     background-color: #f3e7cf;
@@ -24,7 +24,7 @@ input::placeholder{
 }
 aside{
     position: sticky;
-    top: 200px;
+    top: 150px;
 }
 @media (max-width: 1024px){
     .csatornak{

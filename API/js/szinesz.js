@@ -52,7 +52,7 @@ async function kiIrFilmek() {
                                         <button type="button" class="moreInfo" onclick="megnyitas(${dataShow.id})">Több infó</button>
                                         <form>
                                             <div class="mb-3 form-check">
-                                                <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${dataShow.id}">
+                                                <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${dataShow.id}" ${megnezendo.includes(dataShow.id) ? "checked" : ""}>
                                             </div>
                                         </form>
                                 </div>
@@ -71,5 +71,5 @@ kiIrFilmek()
 kiir()
 
 function megnyitas(i) {
-    window.location.href = "szinesz.html?id=" + i;
+    window.location.href = "film.html?id=" + i;
 };

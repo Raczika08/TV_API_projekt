@@ -19,18 +19,18 @@ async function kiirfilm() {
                 var f = new FilmO(data.id, data.name, data.rating.average, data.image.medium, data.premiered, data.genres, data.type, data.language, data.averageRuntime, data.summary)
                 filmek.push(f)
                 document.querySelector(".filmek").innerHTML += `
-            <div class="card my-3" style="width: 16rem;">
+            <div class="card my-3 d-flex flex-column" style="width: 16rem; height: 560px;">
                 <p><img src="${data.image.medium}" class="card-img-top" alt="${data.name}" title="${data.name}"></img> <span class="csillag"> ${data.rating.average} <i class="bi bi-star-fill"></i><span></p>
-                <div class="card-body pt-0">  
+                <div class="card-body pt-0 d-flex flex-column">  
                     <div>
                         <h3 class="filmCim">${data.name}</h3>
                         <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
                     </div>
-                    <div class="d-flex justify-content-between">
+                    <div class="d-flex justify-content-between mt-auto">
                             <button type="button" class="moreInfo" onclick="megnyitas(${data.id})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data.id}">
+                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data.id}" ${megnezendo.includes(data.id) ? "checked" : ""}>
                                 </div>
                             </form>
                     </div>
@@ -92,7 +92,7 @@ function kiIrKeresett(lista) {
                             <button type="button" class="moreInfo" onclick="megnyitas(${lista[i].getId()})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${lista[i].getId()}">
+                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${lista[i].getId()}" ${megnezendo.includes(lista[i].getId()) ? "checked" : ""}>
                                 </div>
                             </form>
                     </div>

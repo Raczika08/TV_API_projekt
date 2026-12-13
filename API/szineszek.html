@@ -20,7 +20,7 @@
                         <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
-                        <li class="m-auto"><a href="">Megnézendő filmek</a></li>
+                        <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
                         <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
@@ -35,8 +35,7 @@
                         <h2 class="text-center mb-4">Kereső sáv</h2>
                         <div class="kereso w-100">
                             <div class="mb-4 text-center">
-                                <input type="text" class="filmKereso m-auto"
-                                    placeholder="Színész neve">
+                                <input type="text" class="filmKereso m-auto pe-5" placeholder="Színész neve">
                             </div>
                         </div>
                     </div>
@@ -86,6 +85,32 @@
         </div>
     </footer>
     <script src="js/szineszek.js"></script>
+    <div class="modal bejelentkezesModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Bejelentkezés</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <input type="text" class="form-control felhasznalonev" placeholder="Felhasználónév">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control filmKereso" placeholder="Email címe">
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control filmKereso" placeholder="Jelszó">
+                    </div>
+                    <p>Példa: KisAnna, kiss.anna9@freemail.hu, KisAnNaVoK</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                    <button type="button" class="btn btn-success">Bejelentkezés</button>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>

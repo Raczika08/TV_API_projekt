@@ -25,7 +25,7 @@ async function kiirfilm() {
                             <button type="button" class="moreInfo" onclick="megnyitasFilm(${data.id})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data.id}">
+                                    <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data.id}" ${megnezendo.includes(data.id) ? "checked" : ""}>
                                 </div>
                             </form>
                     </div>
@@ -74,10 +74,7 @@ async function kiirFilmDb() {
                     document.querySelector(".osszesFilmDb").innerHTML = i++
                 }
             }, 2)
-
-
         }
-
     } catch (error) {
         alert(error)
     }

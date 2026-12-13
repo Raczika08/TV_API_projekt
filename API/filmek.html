@@ -20,7 +20,7 @@
                         <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
-                        <li class="m-auto"><a href="">Megnézendő filmek</a></li>
+                        <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
                         <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
                                 class="profil">Bejelentkezés</a></li>
                     </ul>
@@ -34,26 +34,29 @@
                 <div class="h-75">
                     <div class="keres mx-4 w-75">
                         <h2 class="text-center mb-4">Kereső sáv</h2>
-                        <div class="kereso text-center">
-                            <div class="my-2">
-                                <input type="text" class="filmKereso" placeholder="Film / sorozat címe">
+                        <div class="kereso text-center ">
+                            <div class="w-100">
+                                <input type="text" class="filmKereso w-100" placeholder="Film / sorozat címe">
                             </div>
-                            <div class="my-2">
-                                <select class="mufajok" aria-label="Default select example">
+                            <div class="my-1">
+                                <select class="mufajok w-100" aria-label="Default select example">
                                     <option selected> <span class="fw-bold"></span>Válaszd ki a műfajt</option>
                                 </select>
                             </div>
-                            <div class="my-2">
-                                <input type="number" class="minCsillag" placeholder="Minimum csillag">
+
+                            <div class="my-1">
+                                <p class="text-start">Csillag:</p>
+                                <div class=" d-flex">
+                                    <input type="number" class="minCsillag" placeholder="Minimum csillag">
+                                    <input type="number" class="maxCsillag ms-2" placeholder="Maximum csillag">
+                                </div>
                             </div>
-                            <div class="my-2">
-                                <input type="number" class="maxCsillag" placeholder="Maximum csillag">
-                            </div>
-                            <div class="my-2">
-                                <input type="number" class="minEvszam" placeholder="Legkorábbi év">
-                            </div>
-                            <div class="my-2">
-                                <input type="number" class="maxEvszam" placeholder="Legkésöbbi év">
+                            <div class="my-1">
+                                <p class="text-start">Évszam: </p>
+                                <div class=" d-flex">
+                                    <input type="number" class="minEvszam" placeholder="Legkorábbi év">
+                                    <input type="number" class="maxEvszam ms-2" placeholder="Legkésöbbi év">
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -90,9 +93,12 @@
                         <li><i class="bi bi-geo-alt-fill"></i> Budapest, Filmgyár utca 1.</li>
                     </ul>
                     <div class="footerKozosseg d-flex">
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
                     </div>
                 </div>
             </div>
@@ -102,9 +108,37 @@
             </div>
         </div>
     </footer>
-    <script src="js/FilmO.js"></script>    
+    <div class="modal bejelentkezesModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Bejelentkezés</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <input type="text" class="form-control felhasznalonev" placeholder="Felhasználónév">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control filmKereso" placeholder="Email címe">
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control filmKereso" placeholder="Jelszó">
+                    </div>
+                    <p>Példa: KisAnna, kiss.anna9@freemail.hu, KisAnNaVoK</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                    <button type="button" class="btn btn-success">Bejelentkezés</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/FilmO.js"></script>
+    <script src="js/megnezendo.js"></script>
     <script src="js/film.js"></script>
     <script src="js/filmek.js"></script>
+    
 </body>
 
 </html>
