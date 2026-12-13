@@ -14,7 +14,7 @@ async function kiir() {
             document.querySelector(".nyelv").innerHTML = data.language
             document.querySelector(".mufaj").innerHTML = ((data.genres="Not found")?"Nincs":data.genres)
             document.querySelector(".time .min").innerHTML = perc + " perc"
-            if (data.averageRuntime % 60==0) {
+            if (data.averageRuntime % 60 >=0) {
                 var ora = Math.floor(data.averageRuntime / 60)
                 var perc = data.averageRuntime % 60
                 document.querySelector(".time .hour").innerHTML = ora + " óra"

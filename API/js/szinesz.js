@@ -20,9 +20,9 @@ async function kiir() {
                 if (d.getMonth() + 1 < szulEv[1] || (d.getMonth() + 1 == szulEv[1])&& d.getDate() < szulEv[2]) {
                     kor--
                 }
-                document.querySelector(".halal").innerHTML = "Nem "+ kor +" éves"
+                document.querySelector(".halal").innerHTML = "<strong>Kor: <strong> <span>"+ kor +" éves<span>"
             } else {
-                document.querySelector(".halal").innerHTML = data.deathday
+                document.querySelector(".halal span").innerHTML = data.deathday
             }
         }
     } catch (error) {
@@ -71,5 +71,5 @@ kiIrFilmek()
 kiir()
 
 function megnyitas(i) {
-    window.location.href = "film.html?id=" + i;
+    window.location.href = "szinesz.html?id=" + i;
 };

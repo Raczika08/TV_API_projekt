@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/alap.css">
     <link rel="stylesheet" href="css/style.css">
     <title>TV API</title>
 </head>
@@ -20,7 +21,8 @@
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="">Megnézendő filmek</a></li>
-                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
+                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
+                                class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
@@ -101,7 +103,41 @@
         </section>
     </main>
     <footer>
-        <p class="text-center">&copy;Minden jog fenntartva!</p>
+        <div class="container-fluid footerTartalom">
+            <div class="row align-items-start px-4 pt-4">
+                <div class="col-md-4 mb-4">
+                    <h3 class="footerCim">GeZsoMozi</h3>
+                    <p class="footerLeiras">Ahol minden film egy új élmény. Fedezd fel a filmeket, sorozatokat és a
+                        kedvenc színészeid további szerepeit.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="footerCim">Oldalak</h3>
+                    <ul class="footerLista">
+                        <li><a href="index.html">Kezdőlap</a></li>
+                        <li><a href="filmek.html">Filmek</a></li>
+                        <li><a href="szineszek.html">Színészek</a></li>
+                        <li><a href="">Megnézendő filmek</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="footerCim">Elérhetőség</h3>
+                    <ul class="footerLista">
+                        <li><i class="bi bi-envelope-fill"></i> info@gezsomozi.hu</li>
+                        <li><i class="bi bi-telephone-fill"></i> +36 30 123 4567</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> Budapest, Filmgyár utca 1.</li>
+                    </ul>
+                    <div class="footerKozosseg d-flex">
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footerAlso">
+                <p class="text-center m-0">&copy; 2026 GeZsoMozi. Minden jog fenntartva! Az adatok forrása: TVmaze API.
+                </p>
+            </div>
+        </div>
     </footer>
     <div class="modal bejelentkezesModal" tabindex="-1">
         <div class="modal-dialog">
