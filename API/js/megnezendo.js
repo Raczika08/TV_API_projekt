@@ -3,11 +3,12 @@ var megnezendo = JSON.parse(localStorage.getItem("megnezendo")) || []
 function mentes() {
     localStorage.setItem("megnezendo", JSON.stringify(megnezendo))
 }
+
 async function mentesApi(index) {
     try {
         var responseFilm = await fetch("https://api.tvmaze.com/shows/" + index)
         var dataFilm = await responseFilm.json()
-        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt3", {
+        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt4", {
             method: "POST",
             headers: {
                 'Content-Type': 'application/json'

@@ -152,8 +152,6 @@ footer{
 .modal-body input{
     font-size: 18px;
 }
-@media (max-width: 768px){
-    .footerLeiras{
-        max-width: none;
-    }
+.pcNone{
+    display: none;
 }

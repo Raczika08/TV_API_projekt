@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/alap.css">
     <link rel="stylesheet" href="css/filmek.css">
+    <link rel="stylesheet" href="css/mobil.css">
     <title>TV API</title>
 </head>
 
@@ -15,22 +16,32 @@
     <header class="p-1 mb-5">
         <div class="container-fluid">
             <div class="row my-4">
-                <nav>
-                    <ul class="d-flex justify-content-evenly m-0">
-                        <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
-                        <li class="m-auto"><a href="filmek.html">Filmek</a></li>
-                        <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
-                        <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
-                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
-                                class="profil">Bejelentkezés</a></li>
-                    </ul>
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <h3 class="pcNone">GeZsoMozi Filmek</h3>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse mt-3 " id="navbarTogglerDemo03">
+                            <ul class="navbar-nav d-flex justify-content-evenly m-0 w-100 md-w-75">
+                                    <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
+                                    <li class="m-auto"><a href="filmek.html">Filmek</a></li>
+                                    <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
+                                    <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
+                                    <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
+                                            class="profil pe-3">Bejelentkezés</a></li>
+                                </ul>
+                        </div>
+                    </div>
                 </nav>
             </div>
         </div>
     </header>
     <main class="mx-3">
         <div class="container-fluid d-flex">
-            <aside class="w-25 vh-100 fixed">
+            <aside class="w-25 vh-100 fixed keresoAside">
                 <div class="h-75">
                     <div class="keres mx-4 w-75">
                         <h2 class="text-center mb-4">Kereső sáv</h2>

@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/alap.css">
     <link rel="stylesheet" href="css/film.css">
+    <link rel="stylesheet" href="css/mobil.css">
     <title>TV API</title>
 </head>
 
@@ -15,14 +16,25 @@
     <header class="p-1 mb-5">
         <div class="container-fluid">
             <div class="row my-4">
-                <nav>
-                    <ul class="d-flex justify-content-evenly m-0">
-                        <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
-                        <li class="m-auto"><a href="filmek.html">Filmek</a></li>
-                        <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
-                        <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
-                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
-                    </ul>
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <h3 class="pcNone">GeZsoMozi Filmek</h3>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse mt-3 " id="navbarTogglerDemo03">
+                            <ul class="navbar-nav d-flex justify-content-evenly m-0 w-100 md-w-75">
+                                    <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
+                                    <li class="m-auto"><a href="filmek.html">Filmek</a></li>
+                                    <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
+                                    <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
+                                    <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
+                                            class="profil pe-3">Bejelentkezés</a></li>
+                                </ul>
+                        </div>
+                    </div>
                 </nav>
             </div>
         </div>
@@ -35,7 +47,7 @@
                     <div class="col-lg-6 m-auto">
                         <p class="text-center"><img class="kep w-50 rounded-4" src="" alt="" title=""></p>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-lg-6 jellemzok">
                         <h2>Film jellemzői:</h2>
                         <ul>
                             <li><strong> Típus:</strong> <span class="tipus"></span></li>
@@ -45,7 +57,7 @@
                                         class="min"></span></span></li>
                             <li><strong> Megjelenés:</strong> <span class="megjelenes"></span></li>
                         </ul>
-                        <div class="d-flex">
+                        <div class="d-flex gomb">
                             <button type="button" class="moreInfo megnezendoGomb">Megnézendő</button>
                             <form>
                                 

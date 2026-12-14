@@ -1,0 +1,118 @@
+@media (max-width: 768px){
+    .footerLeiras{
+        max-width: none;
+    }
+}
+@media (min-width: 868px){
+    .navbar .navbar-toggler{
+        display: none;
+    }
+    .navbar .navbar-collapse{
+        display: flex !important;
+    }
+    .navbar .navbar-nav{
+        flex-direction: row;
+    }
+    .maxEvszam, .maxCsillag{
+        margin-left: 10px !important;
+    }
+    .kereso {
+        width: 100% !important;
+    }
+}
+@media (max-width: 868px){
+    .pcNone{
+        display:block;
+    }
+    .collapse{
+        margin-top: 25px;
+        height: 100vh;
+    }
+    nav ul{
+        padding-left: 0;
+        margin-top: 50px;
+    }
+    nav ul li.m-auto, main .container-fluid .keresoAside .keres, main .container-fluid .keresoAside, main .container-fluid section{
+        width: 100% !important;
+    }
+    nav ul li.m-auto{
+        text-align: center;
+        margin: 0 0 25px 0 !important;
+    }
+    nav ul li:first-of-type{
+        margin: 50px 0 25px 0 !important;
+    }
+    .navbar-toggler, .navbar-toggler-icon{
+        color: #4a3326 !important;
+        background-color: #e3d0a8 !important;
+        
+    }
+    .navbar-toggler{
+        border: #8a6a45 1px solid !important;
+    border-radius: 3px !important;
+    box-shadow: 3px 3px 2px 1px #000 !important;
+    }
+    header .row{
+        margin: 10px 0 10px 0 !important;
+    }
+    .rolunkLeiras div:first-of-type{
+        margin-bottom: 20px;
+    }
+    .csatornak{
+        margin-top: 20px !important;
+    }
+    .jellemzok{
+        text-align: center;
+    }
+    .jellemzok ul{
+        padding: 0;
+    }
+    .gomb{
+        justify-content: center
+    }
+    .jellemzok ul li{
+        list-style-type: none;
+        margin-bottom:0 ;
+    }
+    main{
+        width: auto;
+    }
+     main .container-fluid{
+        flex-direction: column;
+    }
+    
+    main .container-fluid .keresoAside{
+        height: auto !important; 
+        position: static !important;
+        margin-bottom: 30px;
+    }
+    .kereso {
+        width: 90% !important;
+        margin-left: 18px;
+    }
+    .header{
+        margin-bottom: 20px !important;
+    }
+    .maxEvszam, .maxCsillag{
+        margin-left: 30px !important;
+    }
+    main .container-fluid .keresoAside .keres{
+        margin: 0 !important;
+    }
+}
+@media (max-width: 724px){
+    .rolunkLeiras{
+        flex-wrap: wrap;
+    }
+    .rolunkLeiras .w-75, .rolunkLeiras .w-50, .rolunkLeira{
+        width: 100% !important;
+    }
+    header .row{
+        margin: 5px 0 5px 0 !important;
+    }
+}
+@media (max-width: 471px){
+    .csatornak{
+        display: none !important;
+    }
+}

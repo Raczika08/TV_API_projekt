@@ -25,7 +25,7 @@ async function kiir() {
             }
             document.querySelector(".megjelenes").innerHTML = data.premiered
             document.querySelector(".leiras").innerHTML = data.summary
-            document.querySelector("form").innerHTML = `<input type="checkbox" class="form-check-input ms-5 pipa" id="exampleCheck${data.id}" ${megnezendo.includes(data.id) ? "checked" : ""}>`
+            document.querySelector("form").innerHTML = `<input type="checkbox" class="form-check-input ms-5 mt-1 pipa" id="exampleCheck${data.id}" ${megnezendo.includes(data.id) ? "checked" : ""}>`
 
         }
     } catch (error) {

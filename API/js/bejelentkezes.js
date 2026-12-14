@@ -28,11 +28,13 @@ function bejelentkezes() {
     var nev = mezok[0].value.trim()
     var email = mezok[1].value.trim()
     var jelszo = mezok[2].value
-
+    
     if (nev == "" || email == "" || jelszo == "") {
         alert("Minden mezőt ki kell tölteni!")
-    } else if (!email.includes("@")) {
+    } else if (!email.includes("@"))  {
         alert("Az email címben kell legyen @ jel!")
+    } else if (!email.endsWith(".hu") )  {
+        alert("Az email címben kell legyen .hu jel!")
     } else {
         localStorage.setItem("felhasznalo", nev)
         bejelentkezesModal.hide()

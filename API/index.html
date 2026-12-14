@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/alap.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobil.css">
     <title>TV API</title>
 </head>
 
@@ -15,15 +16,25 @@
     <header class="p-1 mb-5">
         <div class="container-fluid">
             <div class="row my-4">
-                <nav>
-                    <ul class="d-flex justify-content-evenly m-0">
-                        <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
-                        <li class="m-auto"><a href="filmek.html">Filmek</a></li>
-                        <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
-                        <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
-                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
-                                class="profil">Bejelentkezés</a></li>
-                    </ul>
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <h3 class="pcNone">GeZsoMozi Filmek</h3>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse mt-3 " id="navbarTogglerDemo03">
+                            <ul class="navbar-nav d-flex justify-content-evenly m-0 w-100 md-w-75">
+                                    <li class="m-auto"><a href="index.html">GeZsoMozi</a></li>
+                                    <li class="m-auto"><a href="filmek.html">Filmek</a></li>
+                                    <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
+                                    <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
+                                    <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#"
+                                            class="profil pe-3">Bejelentkezés</a></li>
+                                </ul>
+                        </div>
+                    </div>
                 </nav>
             </div>
         </div>
@@ -33,10 +44,10 @@
             <div class="container-fluid text-center my-5 p-4 rounded rounded-4 rolunk">
                 <h1 class="text-center mt-5 mb-3">GeZsoMozi</h1>
                 <p class="text-center fs-4">Ismerje meg a filmezés világát velünk!</p>
-                <div class="d-flex justify-content-evenly mt-5">
+                <div class="d-flex justify-content-evenly mt-5 rolunkLeiras w-100">
                     <div class="w-75">
                         <h2 class="mb-5">Rólunk</h2>
-                        <div class="w-75 mx-auto fs-5">
+                        <div class="w-75 mx-auto fs-5 ">
                             <p class="elsoBekezdes">A Gezso Mozi célja, hogy a filmek varázslatos világát közelebb hozza
                                 minden
                                 korosztályhoz. Hiszünk abban, hogy egy jó film nem csupán szórakozás, hanem közös
@@ -127,9 +138,12 @@
                         <li><i class="bi bi-geo-alt-fill"></i> Budapest, Filmgyár utca 1.</li>
                     </ul>
                     <div class="footerKozosseg d-flex">
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
                     </div>
                 </div>
             </div>
