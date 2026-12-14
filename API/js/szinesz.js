@@ -48,7 +48,7 @@ async function kiIrFilmek() {
                                     <h3 class="filmCim">${dataShow.name}</h3>
                                     <h2 class="card-title">Megjelenés dátuma: ${dataShow.premiered}</h2>
                                 </div>
-                                <div class="d-flex justify-content-between mt-auto">
+                                <div class="d-flex justify-content-between mt-auto bottom-0">
                                         <button type="button" class="moreInfo" onclick="megnyitas(${dataShow.id})">Több infó</button>
                                         <form>
                                             <div class="mb-3 form-check">

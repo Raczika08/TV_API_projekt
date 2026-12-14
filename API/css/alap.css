@@ -139,6 +139,19 @@ footer{
     padding: 14px 0;
     font-size: 14px;
 }
+.modal-content{
+    background-color: #33241b;
+    color: #f3e7cf;
+}
+.modal-content{
+    border: 1px solid #c9a063;
+}
+.modal-header, .modal-footer{
+    border-color: #8a6a45;
+}
+.modal-body input{
+    font-size: 18px;
+}
 @media (max-width: 768px){
     .footerLeiras{
         max-width: none;

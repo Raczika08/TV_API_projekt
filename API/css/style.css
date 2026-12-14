@@ -1,4 +1,4 @@
-.card, .rolunk, .modal-content{
+.card, .rolunk{
     background-color: #33241b;
     color: #f3e7cf;
 }
@@ -10,18 +10,7 @@
     height: 60px;
     width: 60px;
 }
-.modal-content{
-    border: 1px solid #c9a063;
-}
-.modal-header, .modal-footer{
-    border-color: #8a6a45;
-}
-.btn-close{
-    filter: invert(1);
-}
-.modal-body input{
-    font-size: 18px;
-}
+
 @media (max-width: 1024px){
     .elsoBekezdes{
         display: none;

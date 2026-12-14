@@ -7,13 +7,13 @@ async function mentesApi(index) {
     try {
         var responseFilm = await fetch("https://api.tvmaze.com/shows/" + index)
         var dataFilm = await responseFilm.json()
-        var response = await fetch("https://reeldev.hu/api/6b0fe144c6cc7578489662/teszt.json", {
+        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt3", {
             method: "POST",
             headers: {
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
-                id: dataFilm.id,
+                filmId: dataFilm.id,
                 nev: dataFilm.name,
                 tipus: dataFilm.type,
                 nyelv: dataFilm.language,
@@ -35,23 +35,32 @@ async function mentesApi(index) {
 }
 document.addEventListener("click", function (elem) {
     if (elem.target.classList.contains("pipa")) {
-        var id = Number(elem.target.id.replace("exampleCheck", ""))
-        elem.target.checked = true
-        if (!megnezendo.includes(id)) {
-            megnezendo.push(id)
-            mentes()
-            mentesApi(id)
+        if (!bejelentkezve()) {
+            elem.target.checked = false
+            bejelentkezesMegnyitas()
+        } else {
+            var id = Number(elem.target.id.replace("exampleCheck", ""))
+            elem.target.checked = true
+            if (!megnezendo.includes(id)) {
+                megnezendo.push(id)
+                mentes()
+                mentesApi(id)
+            }
         }
 
     }
 })
 
-var gomb = document.querySelector(".megnezendo")
+var gomb = document.querySelector(".megnezendoGomb")
 if (gomb) {
     var filmId = Number(window.location.search.split("=")[1])
     var pipa = document.querySelector(".form-check-input")
     pipa.checked = megnezendo.includes(filmId)
     gomb.addEventListener('click', () => {
+        if (!bejelentkezve()) {
+            bejelentkezesMegnyitas()
+            return
+        }
         pipa.checked = true
         if (!megnezendo.includes(filmId)) {
             megnezendo.push(filmId)

@@ -45,7 +45,7 @@ function kereses() {
                         <h2 class="card-title">${szineszek[i].country.name}</h2>
                     </div>
                     <div>
-                        <button type="button" class="moreInfo"  onclick="megnyitas(${szineszek[i].id})">További szerepei</button>
+                        <button type="button" class="moreInfo mt-auto bottom-0"  onclick="megnyitas(${szineszek[i].id})">További szerepei</button>
                     </div>
                 </div>
             </div>`

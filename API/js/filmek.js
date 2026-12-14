@@ -26,7 +26,7 @@ async function kiirfilm() {
                         <h3 class="filmCim">${data.name}</h3>
                         <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
                     </div>
-                    <div class="d-flex justify-content-between mt-auto">
+                    <div class="d-flex justify-content-between mt-auto bottom-0">
                             <button type="button" class="moreInfo" onclick="megnyitas(${data.id})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
@@ -129,14 +129,6 @@ document.querySelector(".maxEvszam").addEventListener('input', () => {
 })
 kiirfilm()
 
-document.querySelector(".form-check-input").addEventListener('click', () => {
-    var profil = document.querySelector(".profil").innerHTML
-    if (checkbox.checked && profil == "Bejelentkezés") {
-        myModal.show()
-    } else {
-        console.log("Nincs bejelölve");
-    }
-});
 
 function megnyitas(i) {
     window.location.href = "film.html?id=" + i;

@@ -1,7 +1,7 @@
 
 async function kiIr() {
     try {
-        var response = await fetch("https://reeldev.hu/api/6b0fe144c6cc7578489662/megnezendoFilmek")
+        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt3")
         var data = await response.json()
         document.querySelector(".filmek").innerHTML = ""
         if (data.length > 0) {
@@ -14,8 +14,8 @@ async function kiIr() {
                                 <h3 class="filmCim">${data[i].nev}</h3>
                                 <h2 class="card-title">Megjelenés dátuma: ${data[i].premier}</h2>
                             </div>
-                            <div class="d-flex justify-content-between mt-auto">
-                                    <button type="button" class="moreInfo" onclick="megnyitas(${data[i].id})">Több infó</button>
+                            <div class="d-flex justify-content-between mt-auto bottom-0">
+                                    <button type="button" class="moreInfo" onclick="megnyitas(${data[i].filmId})">Több infó</button>
                                     <form>
                                         <div class="mb-3 form-check">
                                             <input type="checkbox" class="form-check-input mt-1 pipa" id="exampleCheck${data[i].id}" checked>
@@ -34,3 +34,7 @@ async function kiIr() {
     }
 }
 kiIr()
+
+function megnyitas(i) {
+    window.location.href = "film.html?id=" + i;
+};

@@ -25,6 +25,7 @@ async function kiir() {
             }
             document.querySelector(".megjelenes").innerHTML = data.premiered
             document.querySelector(".leiras").innerHTML = data.summary
+            document.querySelector("form").innerHTML = `<input type="checkbox" class="form-check-input ms-5 pipa" id="exampleCheck${data.id}" ${megnezendo.includes(data.id) ? "checked" : ""}>`
 
         }
     } catch (error) {
@@ -47,7 +48,7 @@ async function kiireloado() {
                         <h2 class="card-title fs-4">${data[j].character.name}</2>
                     </div>
                     <div class="mt-auto">
-                        <button type="button" class="moreInfo gombAlul" onclick="megnyitas(${data[j].person.id})">További szerepei</button>
+                        <button type="button" class="moreInfo gombAlul mt-auto bottom-0" onclick="megnyitas(${data[j].person.id})">További szerepei</button>
                     </div>
                 </div>
             </div>`

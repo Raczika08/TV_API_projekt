@@ -1,5 +1,6 @@
-input, select{
+input{
     box-shadow: 2px 2px 1px 0.5px #8a6a45;
+    width: 70%;
 }
 input:focus, select:focus{
     background-color: #f3e7cf;
@@ -23,7 +24,4 @@ input::placeholder{
 aside{
     position: sticky;
     top: 200px;
-}
-.filmKereso{
-    width: 260px;
 }

@@ -21,7 +21,7 @@
                         <li class="m-auto"><a href="filmek.html">Filmek</a></li>
                         <li class="m-auto"><a href="szineszek.html">Színészek</a></li>
                         <li class="m-auto"><a href="megnezendo.html">Megnézendő filmek</a></li>
-                        <li class="m-auto"><a href=""><i class="bi bi-person-circle"></i> Bejelentkezés</a></li>
+                        <li class="m-auto"><i class="bi bi-person-circle px-3"></i><a href="#" class="profil">Bejelentkezés</a></li>
                     </ul>
                 </nav>
             </div>
@@ -41,11 +41,15 @@
                             <li><strong> Típus:</strong> <span class="tipus"></span></li>
                             <li><strong> Nyelv:</strong> <span class="nyelv"></span></li>
                             <li><strong> Műfaj:</strong> <span class="mufaj"></span></li>
-                            <li><strong> Film hossz:</strong> <span class="time"><span class="hour"></span> <span class="min"></span></span></li>
+                            <li><strong> Film hossz:</strong> <span class="time"><span class="hour"></span> <span
+                                        class="min"></span></span></li>
                             <li><strong> Megjelenés:</strong> <span class="megjelenes"></span></li>
                         </ul>
                         <div class="d-flex">
-                            <button type="button" class="moreInfo megnezendo">Megnézendő</button>
+                            <button type="button" class="moreInfo megnezendoGomb">Megnézendő</button>
+                            <form>
+                                
+                            </form>
                         </div>
                     </div>
                 </div>
@@ -87,9 +91,12 @@
                         <li><i class="bi bi-geo-alt-fill"></i> Budapest, Filmgyár utca 1.</li>
                     </ul>
                     <div class="footerKozosseg d-flex">
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="d-flex justify-content-center align-items-center" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
                     </div>
                 </div>
             </div>
@@ -126,6 +133,8 @@
             </div>
         </div>
     </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bejelentkezes.js"></script>
     <script src="js/megnezendo.js"></script>
     <script src="js/film.js"></script>
 </body>

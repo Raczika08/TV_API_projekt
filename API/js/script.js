@@ -1,7 +1,3 @@
-const myModal = new bootstrap.Modal('.bejelentkezesModal', {
-    keyboard: false
-})
-
 async function kiirfilm() {
     var db = 0
     var i = 0
@@ -21,7 +17,7 @@ async function kiirfilm() {
                             <h3 class="filmCim">${data.name}</h3>
                             <h2 class="card-title">Megjelenés dátuma: ${data.premiered}</h2>
                         </div>
-                    <div class="d-flex justify-content-between">
+                    <div class="d-flex justify-content-between mt-auto bottom-0">
                             <button type="button" class="moreInfo" onclick="megnyitasFilm(${data.id})">Több infó</button>
                             <form>
                                 <div class="mb-3 form-check">
@@ -114,15 +110,6 @@ kiirFilmDb()
 kiireloado()
 kiirfilm()
 kiIrEvek()
-
-document.querySelector("input .pipa").addEventListener("click", ()=> {
-    var profil = document.querySelector(".profil").innerHTML
-    if (checkbox.checked && profil == "Bejelentkezés") {
-        myModal.show()
-    } else {
-        console.log("Nincs bejelölve");
-    }
-});
 
 function megnyitasFilm(i) {
     window.location.href = "film.html?id=" + i;
