@@ -1,7 +1,7 @@
 
 async function kiIr() {
     try {
-        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt4")
+        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/GeZsoMegnezendo")
         var data = await response.json()
         document.querySelector(".filmek").innerHTML = ""
         if (data.length > 0) {
@@ -30,7 +30,7 @@ async function kiIr() {
         }
 
     } catch (error) {
-        alert("hiba" + error)
+        console.log("hiba" + error)
     }
 }
 kiIr()

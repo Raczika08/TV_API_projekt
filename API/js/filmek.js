@@ -41,7 +41,7 @@ async function kiirfilm() {
         }
         kereses()
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 function kereses() {

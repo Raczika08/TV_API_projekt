@@ -27,7 +27,7 @@ async function kiireloado() {
         }
         kereses()
     } catch (error) {
-        alert(error + data.id)
+        console.log(error + data.id)
     }
 }
 function kereses() {

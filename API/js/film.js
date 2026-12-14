@@ -29,7 +29,7 @@ async function kiir() {
 
         }
     } catch (error) {
-        alert("Hiba" + error)
+        console.log(error)
     }
 }
 async function kiireloado() {
@@ -57,7 +57,7 @@ async function kiireloado() {
         }
 
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 kiireloado()

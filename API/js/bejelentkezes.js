@@ -30,15 +30,16 @@ function bejelentkezes() {
     var jelszo = mezok[2].value
     
     if (nev == "" || email == "" || jelszo == "") {
-        alert("Minden mezőt ki kell tölteni!")
+        toastUzenet("Minden mezőt ki kell tölteni!", "Hibaüzenet")
     } else if (!email.includes("@"))  {
-        alert("Az email címben kell legyen @ jel!")
+        toastUzenet("Az email címnek tartalmaznia kell @ karaktert!", "Hibaüzenet")
     } else if (!email.endsWith(".hu") )  {
-        alert("Az email címben kell legyen .hu jel!")
+        toastUzenet("Az emial címnek '.hu'-ra kell végződnie!", "Hibaüzenet")
     } else {
         localStorage.setItem("felhasznalo", nev)
         bejelentkezesModal.hide()
         fejlecFrissit()
+        toastUzenet("Sikeresen bejelentkezett a GeZsoMozi oldalára!", "Sikeres bejelentkezés")
     }
 }
 
@@ -51,12 +52,9 @@ function kijelentkezes() {
     fejlecFrissit()
 }
 
-document.querySelector(".profil").addEventListener("click", (e) => {
-    e.preventDefault()
+document.querySelector(".profil").addEventListener("click", () => {
     if (bejelentkezve()) {
-        if (confirm("Szeretnél kijelentkezni?")) {
-            kijelentkezes()
-        }
+        toastUzenet("Sikeresen kijelentkezett a GeZsoMozi oldaláról!", "Sikeres kijelentkezés")
     } else {
         bejelentkezesMegnyitas()
     }

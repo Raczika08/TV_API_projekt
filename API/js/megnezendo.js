@@ -8,7 +8,7 @@ async function mentesApi(index) {
     try {
         var responseFilm = await fetch("https://api.tvmaze.com/shows/" + index)
         var dataFilm = await responseFilm.json()
-        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/teszt4", {
+        var response = await fetch("https://reeldev.hu/api/6b0fe0c0668e4613363933/GeZsoMegnezendo", {
             method: "POST",
             headers: {
                 'Content-Type': 'application/json'
@@ -27,10 +27,10 @@ async function mentesApi(index) {
         })
         var data = await response.json()
         if (data["message"] == "Data created") {
-            alert("Sikeres hozzáadás!")
+            toastUzenet("Sikeresen hozzáadta a filmet a megnézendő listájához!", "Sikeres hozzáadás")
         }
     } catch (error) {
-        alert("Hiba " + error)
+        console.log("Hiba " + error)
     }
 
 }
@@ -60,13 +60,13 @@ if (gomb) {
     gomb.addEventListener('click', () => {
         if (!bejelentkezve()) {
             bejelentkezesMegnyitas()
-            return
-        }
-        pipa.checked = true
-        if (!megnezendo.includes(filmId)) {
-            megnezendo.push(filmId)
-            mentes()
-            mentesApi(filmId)
+        }else{
+            pipa.checked = true
+            if (!megnezendo.includes(filmId)) {
+                megnezendo.push(filmId)
+                mentes()
+                mentesApi(filmId)
+            }
         }
     })
 }

@@ -26,7 +26,7 @@ async function kiir() {
             }
         }
     } catch (error) {
-        alert("Hiba" + error)
+        console.log("Hiba" + error)
     }
 }
 async function kiIrFilmek() {
@@ -59,12 +59,12 @@ async function kiIrFilmek() {
                             </div>
                         </div>`
                 } catch (error) {
-                    alert(error)
+                    console.log(error)
                 }
             }
         }
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 kiIrFilmek()

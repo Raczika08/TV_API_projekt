@@ -30,7 +30,7 @@ async function kiirfilm() {
             }
         }
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 async function kiireloado() {
@@ -59,7 +59,7 @@ async function kiireloado() {
             }
         }
     } catch (error) {
-        alert(error + data.id)
+        console.log(error + data.id)
     }
 }
 async function kiirFilmDb() {
@@ -76,7 +76,7 @@ async function kiirFilmDb() {
             }, 2)
         }
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 function kiIrEvek() {
@@ -105,7 +105,7 @@ async function kiirEloadoDb() {
         }
 
     } catch (error) {
-        alert(error)
+        console.log(error)
     }
 }
 
