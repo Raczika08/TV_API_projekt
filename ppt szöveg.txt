@@ -1,0 +1,77 @@
+ppt szöveg
+
+Tartalomjegyzék: 
+
+eszközök
+technológia
+csapatmunka
+feladatmegosztás
+tapasztalatok
+összegzés
+
+eszközök:
+
+w3schools - sgeítség
+vs code - kódólás
+google - ötletelés, kód futtatása
+bootstrap - modal, toast
+GitHub - feladatok feltöltése
+trello - feladatok kiosztása, követése
+figma - az oldal megtervezése
+TVmaze API - adatok beszerzése
+reeldev - megnézendő filmek tárolása
+slidekit - ppt design ötlet
+
+technológia:
+
+HTML
+CSS
+JavaScript
+
+csapatmunka/ feladatmegosztás: 
+
+50 - 50
+Zsolt:
+figma 60%:
+html 60%
+mobil css 60%
+css 30%
+JavaScript 40%
+GitHub,trello 50%
+
+Gergő: 
+figma 40% 
+mobil css 40%
+css 70%
+html 40%
+JavaScript 60%
+GitHub, trello 50%
+
+tapasztalatok: 
+
+eleinte megküzdöttünk az API-val
+
+
+
+
+
+1.hét:
+
+api böngészése, ötletelés
+
+2.hét: 
+
+tervezés, oldal alapjának összetétele, a film és szinész kártyák létrehozása, alap design, API működésének megértése
+
+3.hét:
+
+design kidolgozása, API-ba írás, filmek/színészek oldalának összetétele, mobil css, szűrés, ppt, oldal funkcióinak tesztelése véglegesítés
+
+összegzés:
+
+poz:
+új csapat, gördülékeny dinamikus munka, egyetértés, egymás segítése
+neg:
+fáradtság, éjszakába nyúló munka
+poz&neg:
+ai használat tiltása
